@@ -1,6 +1,3 @@
 #Demo Git Repository
 
-This is the first file in this repo :wq
-:w
-:wq
-
+This is the first file in this repo.
